@@ -1,0 +1,105 @@
+[
+  {
+    "lead_id": "L001",
+    "customer_name": "Rohan Mehta",
+    "contact_number": "+91-9814011223",
+    "location_preference": "Mohali",
+    "property_requirement": "2 BHK Flat",
+    "bedrooms": 2,
+    "property_type": "Flat",
+    "min_budget": null,
+    "max_budget": 6500000,
+    "budget_display": "Up to ₹65.00 Lakh",
+    "other_preferences": "Covered parking and park facing",
+    "enquiry_message": "Looking for a 2 BHK flat in Mohali under 65 lakh with parking.",
+    "matched_property_ids": [
+      "P001",
+      "P002"
+    ],
+    "enquiry_date": "2026-12-12 10:30",
+    "status": "Site Visit Requested",
+    "follow_up_required": true
+  },
+  {
+    "lead_id": "L002",
+    "customer_name": "Priya Nair",
+    "contact_number": "+91-9876540192",
+    "location_preference": "Chandigarh",
+    "property_requirement": "3 BHK Flat",
+    "bedrooms": 3,
+    "property_type": "Flat",
+    "min_budget": 7500000,
+    "max_budget": 9500000,
+    "budget_display": "₹75.00 Lakh - ₹95.00 Lakh",
+    "other_preferences": "Near schools and hospitals",
+    "enquiry_message": "Need a 3 BHK apartment in Chandigarh between 75 lakh and 95 lakh.",
+    "matched_property_ids": [
+      "P003"
+    ],
+    "enquiry_date": "2026-12-13 15:45",
+    "status": "Interested",
+    "follow_up_required": true
+  },
+  {
+    "lead_id": "L003",
+    "customer_name": "Vikramjeet Singh",
+    "contact_number": "+91-9915500871",
+    "location_preference": "Zirakpur",
+    "property_requirement": "2 BHK Flat",
+    "bedrooms": 2,
+    "property_type": "Flat",
+    "min_budget": null,
+    "max_budget": 6000000,
+    "budget_display": "Up to ₹60.00 Lakh",
+    "other_preferences": "Ready to move",
+    "enquiry_message": "Want a ready-to-move 2 BHK flat in Zirakpur up to 60 lakh.",
+    "matched_property_ids": [
+      "P004"
+    ],
+    "enquiry_date": "2026-12-14 11:15",
+    "status": "New",
+    "follow_up_required": true
+  },
+  {
+    "lead_id": "L004",
+    "customer_name": "Neha Kapoor",
+    "contact_number": "+91-9888234510",
+    "location_preference": "Kharar",
+    "property_requirement": "2 BHK Flat",
+    "bedrooms": 2,
+    "property_type": "Flat",
+    "min_budget": null,
+    "max_budget": 4500000,
+    "budget_display": "Up to ₹45.00 Lakh",
+    "other_preferences": "Highway connectivity",
+    "enquiry_message": "Searching for an affordable 2 BHK flat in Kharar under 45 lakh.",
+    "matched_property_ids": [
+      "P011"
+    ],
+    "enquiry_date": "2026-12-10 16:20",
+    "status": "Converted",
+    "follow_up_required": false
+  },
+  {
+    "lead_id": "L005",
+    "customer_name": "Website Enquiry",
+    "contact_number": "Not provided",
+    "location_preference": "Mohali",
+    "property_requirement": "2 BHK Flat",
+    "bedrooms": 2,
+    "property_type": "Flat",
+    "min_budget": null,
+    "max_budget": 6500000,
+    "budget_display": "Up to ₹65 Lakh",
+    "other_preferences": "",
+    "enquiry_message": "I need a 2 BHK flat in Mohali under 65 lakh.",
+    "matched_property_ids": [
+      "P001",
+      "P002"
+    ],
+    "enquiry_date": "2026-12-15 17:24",
+    "status": "New",
+    "follow_up_required": true,
+    "submission_id": "231ccfa0-e00b-4925-8ea8-cd9a9cf937d4"
+  }
+]
